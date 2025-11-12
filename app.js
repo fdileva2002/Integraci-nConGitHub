@@ -3,7 +3,12 @@ const jokes = [
   "Programador: '¡Funciona!' Jefe: '¿Y probaste con datos reales?' Programador: '...'",
   "—¿Cuál es el colmo de un jardinero? —Que siempre lo dejen plantado.",
   "Mi memoria es tan mala que a veces me olvido que tengo mala memoria.",
-  "—¿Qué hace una abeja en el gimnasio? —¡Zum-ba!"
+  "—¿Qué hace una abeja en el gimnasio? —¡Zum-ba!",
+  "—¿Qué hace un pez? —Nada.",
+  "—¿Cuál es el animal más antiguo? —La cebra, porque está en blanco y negro.",
+  "—¿Qué le dice una impresora a otra? —¿Esa hoja es tuya o es una impresión mía?",
+  "—¿Qué hace una vaca cuando sale el sol? —Sombra.",
+  "—¿Qué hace un semáforo en el gimnasio? —Cambia de color."
 ];
 
 let idx = 0;
@@ -18,7 +23,6 @@ function render() {
   elCounter.textContent = `${idx + 1} / ${jokes.length}`;
 }
 
-// Navegación circular
 btnNext.addEventListener("click", () => {
   idx = (idx + 1) % jokes.length;
   render();
@@ -28,5 +32,4 @@ btnPrev.addEventListener("click", () => {
   render();
 });
 
-// Mostrar primero
 render();
