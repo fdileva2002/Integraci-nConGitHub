@@ -1,0 +1,9 @@
+:root { --max: 680px; }
+main { padding-bottom: 2rem; }
+.card { border-radius: .8rem; }
+.card-body { min-height: 120px; display: flex; align-items: center; }
+@media (min-width: 768px) {
+  .card { margin-top: 1rem; }
+}
+
+body { line-height: 1.5; }
